@@ -1,0 +1,9 @@
+products=["milk","bread","cipsy","egg","rice","butter"]
+products[1]="juice"
+products.append("pasta")
+products.append("water")
+products.pop()
+products.sort()
+print(products)
+print(len(products))
+print(products[:3])
